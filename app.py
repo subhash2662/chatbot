@@ -211,7 +211,7 @@ if len(st.session_state.messages) == 0:
         """
         ## 👋 Welcome
 
-        This chatbot is powered by **Groq Llama 3.3**.
+        This chatbot is powered by **Subhash Groq Llama 3.3**.
 
         ### Features
 
