@@ -53,7 +53,7 @@ def start_new_chat():
 with st.sidebar:
 
     st.title("🤖 AI Chatbot")
-    st.caption("Powered by Groq")
+    st.caption("Powered by Subhash")
 
     st.divider()
 
